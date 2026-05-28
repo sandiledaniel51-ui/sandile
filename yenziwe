@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Heart Link</title>
+</head>
+<body style="font-family: Arial, sans-serif; text-align: center; padding: 40px;">
+  <a href="https://yourhost.com/index.html" target="_blank" style="font-size: 24px; color: #e53935; text-decoration: none;">
+    Click here to see your Heart Message for Yenziwe ❤️
+  </a>
+</body>
+</html>
